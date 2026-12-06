@@ -14,3 +14,9 @@ Welcome to the class demo repository! This project shows how to structure, uploa
 
 ## 🌐 Live Demo
 Once uploaded, you can host this project for free using **GitHub Pages** under **Settings > Pages**.
+
+## 🤝 How to Contribute (PR Workflow)
+1. Create a new branch: `git checkout -b feature/your-name`
+2. Make your changes and commit: `git commit -am "Describe your change"`
+3. Push your branch: `git push -u origin feature/your-name`
+4. Open a **Pull Request** on GitHub to merge into `main`.
