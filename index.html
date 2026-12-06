@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Classroom Demo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Hello, Students! 👋</h1>
+    <p>This project is successfully hosted on <strong>GitHub</strong>.</p>
+    <button id="demoBtn">Click to Test JavaScript</button>
+    <p id="message"></p>
+  </div>
+
+  <script>
+    document.getElementById('demoBtn').addEventListener('click', function() {
+      document.getElementById('message').textContent = '🎉 Great job! You are ready to start coding.';
+    });
+  </script>
+</body>
+</html>
