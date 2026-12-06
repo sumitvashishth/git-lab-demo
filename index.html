@@ -8,15 +8,30 @@
 </head>
 <body>
   <div class="card">
+    <span class="badge">PR Demo v1.1</span>
     <h1>Hello, Students! 👋</h1>
     <p>This project is successfully hosted on <strong>GitHub</strong>.</p>
+
     <button id="demoBtn">Click to Test JavaScript</button>
     <p id="message"></p>
+
+    <hr>
+
+    <div class="counter-box">
+      <p>Students checked in: <strong id="count">0</strong></p>
+      <button id="attendBtn" class="secondary-btn">+ Mark Attendance</button>
+    </div>
   </div>
 
   <script>
     document.getElementById('demoBtn').addEventListener('click', function() {
       document.getElementById('message').textContent = '🎉 Great job! You are ready to start coding.';
+    });
+
+    let attendees = 0;
+    document.getElementById('attendBtn').addEventListener('click', function() {
+      attendees++;
+      document.getElementById('count').textContent = attendees;
     });
   </script>
 </body>
