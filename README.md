@@ -20,3 +20,4 @@ Once uploaded, you can host this project for free using **GitHub Pages** under *
 2. Make your changes and commit: `git commit -am "Describe your change"`
 3. Push your branch: `git push -u origin feature/your-name`
 4. Open a **Pull Request** on GitHub to merge into `main`.
+5. demo **git stash and rebase** on GitHub to merge into `main`.
