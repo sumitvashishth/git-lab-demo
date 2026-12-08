@@ -11,6 +11,9 @@ Welcome to the class demo repository! This project shows how to structure, uploa
 1. Click the green **Code** button above and select **Download ZIP** (or use `git clone`).
 2. Extract the folder on your computer.
 3. Double-click `index.html` to open it in any web browser.
+4. for testing purpose for squash and view it in the repo.
+5. second test for squash --for testing purpose for squash and view it in the repo.
+
 
 ## 🌐 Live Demo
 Once uploaded, you can host this project for free using **GitHub Pages** under **Settings > Pages**.
